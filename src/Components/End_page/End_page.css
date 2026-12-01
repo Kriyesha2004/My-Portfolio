@@ -1,14 +1,14 @@
 .footer {
   padding: 30px 20px;
   text-align: center;
-  background: #20051B;
-  color: #DDE3E8;
+  background: #07091a;
+  color: #f7f8fc;
   border-top: 1px solid rgba(221, 227, 232, 0.1);
   font-size: 1rem;
 }
 
 .footer-brand {
-  color: #EAAA00;
+  color: #ff91c2;
   font-weight: 700;
   letter-spacing: 0.5px;
 }

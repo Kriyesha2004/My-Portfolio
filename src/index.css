@@ -1,13 +1,13 @@
 :root {
-  --color-light: #DDE3E8;
-  --color-plum: #3A0F34;
-  --color-gold: #EAAA00;
-  --color-plum-dark: #270823;
-  --color-plum-surface: #491341;
-  --color-gold-hover: #ffbf1a;
-  --color-gold-glow: rgba(234, 170, 0, 0.35);
-  --color-light-muted: rgba(221, 227, 232, 0.75);
-  --color-light-faint: rgba(221, 227, 232, 0.15);
+  --color-light: #f7f8fc;
+  --color-plum: #090d22;
+  --color-gold: #ff3d91;
+  --color-plum-dark: #07091a;
+  --color-plum-surface: #11162f;
+  --color-gold-hover: #ff70ab;
+  --color-gold-glow: rgba(255, 61, 145, 0.35);
+  --color-light-muted: rgba(247, 248, 252, 0.72);
+  --color-light-faint: rgba(247, 248, 252, 0.12);
 }
 
 /* Universal box-sizing and responsive defaults */
@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  font-family: 'Outfit', sans-serif;
+  font-family: 'Outfit', 'Poppins', sans-serif;
   font-size: 16px;
   background-color: var(--color-plum);
   color: var(--color-light);
@@ -67,4 +67,8 @@ svg {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+section {
+  scroll-margin-top: 74px;
 }

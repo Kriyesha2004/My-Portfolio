@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import "./First.css"; // Import the CSS
+import profileImage from "../../assets/your2.png";
+import resumePDF from "../../assets/Chathumi Kriyesha_CV_2026.pdf";
 
 const words = ["Developer", "Leader", "Creator"];
 
@@ -15,7 +17,7 @@ export default function First() {
   }, []);
 
   return (
-    <section className="hero-section">
+    <section className="hero-section" id="hero">
       <div className="hero-bg"></div>
       <div className="pattern-overlay"></div>
       <div className="gradient-overlay"></div>
@@ -28,9 +30,16 @@ export default function First() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="content-inner"
         >
+          <div className="hero-kicker">Portfolio / 2026</div>
           <div className="hero-name">
             <h1 className="intro">Hi, I'm</h1>
-            <h1 className="name">Chathumi</h1>
+            <h1 className="name">Chathumi Kriyesha</h1>
+          </div>
+          <p className="hero-role">Full-Stack Developer / UI Enthusiast</p>
+          <p className="hero-summary">I build clean, scalable digital experiences with modern web technologies.</p>
+          <div className="hero-actions">
+            <a className="primary-btn" href={resumePDF} download>Download CV</a>
+            <a className="secondary-btn" href="#projects">View Projects</a>
           </div>
 
           <div className="word-cycle">
@@ -48,7 +57,6 @@ export default function First() {
             </AnimatePresence>
             <div className="underline"></div>
           </div>
-
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -63,6 +71,9 @@ export default function First() {
             </motion.div>
           </motion.div>
         </motion.div>
+      </div>
+      <div className="hero-portrait" aria-hidden="true">
+        <img src={profileImage} alt="" />
       </div>
 
       {/* Floating particles */}

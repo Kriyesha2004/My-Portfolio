@@ -29,6 +29,13 @@ const About = () => {
         Seeking a Full-Stack or Frontend Junior Developer / Intern role to contribute to high-impact software solutions and grow into a versatile developer who can make a difference.
       </motion.p>
 
+      <div className="about-stats" aria-label="Profile highlights">
+        <div><strong>1+</strong><span>Years experience</span></div>
+        <div><strong>8+</strong><span>Projects</span></div>
+        <div><strong>14</strong><span>Core skills</span></div>
+        <div><strong>2</strong><span>Internships</span></div>
+      </div>
+
       <motion.h3
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
