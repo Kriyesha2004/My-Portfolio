@@ -6,6 +6,21 @@ import { FaBriefcase } from "react-icons/fa";
 const Experience = () => {
   const experiences = [
     {
+      id: 2,
+      title: "Marketing Executive",
+      company: "RCIC Master",
+      duration: "December 2026 – Present",
+      description:
+        "Supporting the development and execution of digital marketing strategies to strengthen brand awareness and online presence. Creating and managing engaging content for social media platforms and digital channels. Assisting with promotional campaigns, audience engagement, and lead generation activities. Conducting market research to identify audience interests and marketing opportunities while collaborating with the team to achieve business objectives.",
+    },
+    {
+      id: 3,
+      title: "Software Engineer (Part-Time)",
+      company: "Widget Pixels",
+      duration: "December 2026 – Present",
+      description:
+        "Contributing to software development projects by implementing and maintaining frontend and backend application features. Developing and enhancing application functionality to deliver reliable and user-friendly solutions. Collaborating with team members to understand technical requirements, troubleshoot issues, and implement solutions. Applying software development best practices, including clean coding, debugging, documentation, and version control.",
+    }, {
       id: 1,
       title: "Full-Stack Developer Intern",
       company: "Courtaulds Clothing Lanka (Pvt) Ltd",
